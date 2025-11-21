@@ -2,7 +2,7 @@
 Primer ejercicio de preguntas
 
 
-1. ¿Qué es una página web?
+1. ¿Qué es una página webee?
 
 
 Respuesta.
